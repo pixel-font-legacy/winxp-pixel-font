@@ -25,7 +25,7 @@ DUMP_CONFIGS = [
             SubConfig(
                 font_number=3,
                 font_name='gungsuhche',
-            )
+            ),
         ],
     ),
     DumpConfig(
